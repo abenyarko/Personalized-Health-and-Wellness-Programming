@@ -27,6 +27,98 @@ This professional portfolio demonstrates an integrated approach to health educat
 
 Recovery Strategies is a collegiate sports medicine educational presentation covering the domains above. The current draft contains 45 slides. Public release is pending clinical claim review, citation completion, privacy and permissions checks. The presentation is not a clinical nutrition credential or a validated diagnostic instrument.
 
+## Featured Deliverable
+
+### Recovery Strategies 2026
+
+A comprehensive 46-slide health and wellness educational
+presentation integrating nutrition, hydration, exercise
+science, preventive healthcare, sleep health, and
+individualized recovery strategies.
+
+[View Educational Presentation (PDF)](presentations/Recovery-Strategies-2026.pdf)
+
+## Educational Presentation & Visualizations
+
+The Recovery Strategies 2026 presentation demonstrates the
+translation of clinical healthcare, nutrition, exercise science,
+and wellness concepts into practical educational programming.
+
+The 46-slide presentation integrates preventive healthcare,
+nutrition education, hydration, recovery strategies,
+individualized wellness monitoring, and sleep health.
+
+[View Full Recovery Strategies Presentation](presentations/Recovery-Strategies-2026.pdf)
+
+### 1. Comprehensive Health & Wellness Framework
+
+The recovery framework integrates multiple dimensions of
+health and wellness, including nutrition, hydration, sleep,
+physical activity, recovery, and preventive healthcare.
+
+![Recovery Strategies](images/recovery-strategies.png)
+
+### 2. Foundational Nutrition Education
+
+Nutrition education emphasizes daily energy demands,
+macronutrient intake, nutrient timing, protein distribution,
+recovery nutrition, and practical food choices.
+
+![Nutrition Strategies](images/nutrition-strategies.png)
+
+### 3. Micronutrients & Nutritional Health
+
+Educational programming incorporates micronutrient awareness
+and practical dietary sources, including the role of vitamin D
+in bone health and physical wellness.
+
+![Vitamin D Nutrition](images/vitamin-d-nutrition.png)
+
+### 4. Hydration & Electrolyte Education
+
+Hydration education addresses fluid intake and hydration
+strategies in the context of physical activity and recovery.
+
+![Hydration Strategies](images/hydration-strategies.png)
+
+### 5. Preventive Healthcare & Hygiene
+
+Preventive healthcare education emphasizes personal hygiene,
+healthy environments, and practical illness prevention habits.
+
+![Preventive Health](images/preventive-health.png)
+
+### 6. Individualized Wellness Monitoring
+
+Longitudinal wellness survey findings inform personalized
+recovery strategies, individualized baseline assessments,
+and continuous program improvement.
+
+The findings shown are specific to the collegiate athletic
+population studied and are not intended as general clinical
+or causal conclusions.
+
+![Individualized Wellness Monitoring](images/individualized-wellness-monitoring.png)
+
+### 7. Sleep Health & Lifestyle Education
+
+Sleep education incorporates consistent sleep schedules,
+bedtime routines, environmental considerations, and
+behavioral strategies supporting sleep health and recovery.
+
+![Sleep Strategies](images/sleep-strategies.png)
+
+### Educational Scope
+
+These materials were originally developed within collegiate
+sports medicine and are provided for educational purposes
+and professional portfolio demonstration.
+
+Nutrition and supplementation recommendations should be
+reviewed with appropriately qualified healthcare and
+nutrition professionals. Applications to other populations
+require appropriate adaptation.
+
 ## Program evaluation
 
 The presentation summarizes 2025 wellness survey findings and proposed changes to monitoring schedules, including pre-game and post-game assessments and greater emphasis on individual changes. These observations are descriptive and do not establish causal effects or validated readiness prediction.
