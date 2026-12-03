@@ -25,7 +25,7 @@ This professional portfolio demonstrates an integrated approach to health educat
 
 ## Educational presentation
 
-Recovery Strategies is a collegiate sports medicine educational presentation covering the domains above. The current draft contains 45 slides. Public release is pending clinical claim review, citation completion, privacy and permissions checks. The presentation is not a clinical nutrition credential or a validated diagnostic instrument.
+Recovery Strategies is a 46-slide educational presentation originally developed within collegiate sports medicine. It explores foundational nutrition, hydration, physical recovery, preventive healthcare, sleep health, and individualized wellness monitoring. The presentation is included as a professional portfolio example; selected clinical claims, references, and third-party materials remain under review.
 
 ## Featured Deliverable
 
@@ -36,7 +36,7 @@ presentation integrating nutrition, hydration, exercise
 science, preventive healthcare, sleep health, and
 individualized recovery strategies.
 
-[View Educational Presentation (PDF)](presentations/Recovery Strategies-GitHub Version.pdf)
+[Download Editable Presentation (PowerPoint)](presentations/Recovery%20Strategies%20-%20GitHub%20Version.pptx)
 
 ## Educational Presentation & Visualizations
 
@@ -48,7 +48,7 @@ The 46-slide presentation integrates preventive healthcare,
 nutrition education, hydration, recovery strategies,
 individualized wellness monitoring, and sleep health.
 
-[View Full Recovery Strategies Presentation](presentations/Recovery Strategies-GitHub Version.pdf)
+[View Recovery Strategies Presentation (PDF)](presentations/Recovery%20Strategies%20-%20GitHub%20Version.pdf)
 
 ### 1. Comprehensive Health & Wellness Framework
 
