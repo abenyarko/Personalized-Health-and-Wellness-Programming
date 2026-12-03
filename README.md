@@ -36,8 +36,6 @@ presentation integrating nutrition, hydration, exercise
 science, preventive healthcare, sleep health, and
 individualized recovery strategies.
 
-[Download Editable Presentation (PowerPoint)](presentations/Recovery%20Strategies%20-%20GitHub%20Version.pptx)
-
 ## Educational Presentation & Visualizations
 
 The Recovery Strategies 2026 presentation demonstrates the
