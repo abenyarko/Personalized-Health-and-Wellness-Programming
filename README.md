@@ -36,7 +36,7 @@ presentation integrating nutrition, hydration, exercise
 science, preventive healthcare, sleep health, and
 individualized recovery strategies.
 
-[View Educational Presentation (PDF)](presentations/Recovery-Strategies-2026.pdf)
+[View Educational Presentation (PDF)](presentations/Recovery Strategies-GitHub Version.pdf)
 
 ## Educational Presentation & Visualizations
 
@@ -48,7 +48,7 @@ The 46-slide presentation integrates preventive healthcare,
 nutrition education, hydration, recovery strategies,
 individualized wellness monitoring, and sleep health.
 
-[View Full Recovery Strategies Presentation](presentations/Recovery-Strategies-2026.pdf)
+[View Full Recovery Strategies Presentation](presentations/Recovery Strategies-GitHub Version.pdf)
 
 ### 1. Comprehensive Health & Wellness Framework
 
