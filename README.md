@@ -25,7 +25,7 @@ This professional portfolio demonstrates an integrated approach to health educat
 
 ## Educational presentation
 
-Recovery Strategies 2026 is a collegiate sports medicine educational presentation covering the domains above. The current draft contains 45 slides. Public release is pending clinical claim review, citation completion, privacy and permissions checks. The presentation is not a clinical nutrition credential or a validated diagnostic instrument.
+Recovery Strategies is a collegiate sports medicine educational presentation covering the domains above. The current draft contains 45 slides. Public release is pending clinical claim review, citation completion, privacy and permissions checks. The presentation is not a clinical nutrition credential or a validated diagnostic instrument.
 
 ## Program evaluation
 
@@ -36,6 +36,33 @@ For the complementary quantitative project, see [Sports Wellness Analytics](http
 ## Transferable applications
 
 The framework may be adapted to corporate wellness, executive health and preventive health education, subject to population-specific needs, professional oversight and appropriate clinical boundaries. These are proposed applications, not claims of prior executive wellness service delivery.
+
+## Professional Value & Impact
+
+This project demonstrates the integration of clinical healthcare expertise, health education, exercise science, individualized wellness programming, and data-informed program management.
+
+### Core Professional Capabilities
+
+- Development of comprehensive health and wellness educational programming.
+- Translation of nutrition, exercise science, sleep, and recovery concepts into practical lifestyle strategies.
+- Individualized wellness monitoring and personalized recovery planning.
+- Integration of longitudinal wellness assessments into clinical decision support.
+- Multidisciplinary healthcare collaboration and professional scope-of-practice awareness.
+- Continuous program evaluation and improvement.
+
+### Transferable Applications
+
+The framework offers potential applications across multiple healthcare and wellness environments:
+
+- Corporate Health & Wellness
+- Executive and Concierge Wellness Services
+- Preventive Healthcare
+- Sports Medicine and Human Performance
+- Employee Wellness Programming
+- Digital Health and Personalized Monitoring
+- Healthcare Program Management
+
+The project demonstrates how clinical expertise and analytical capabilities can complement one another to support personalized, proactive, and evidence-informed wellness services.
 
 ## Author
 
