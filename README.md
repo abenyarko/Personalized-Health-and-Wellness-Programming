@@ -29,7 +29,7 @@ Recovery Strategies is a collegiate sports medicine educational presentation cov
 
 ## Featured Deliverable
 
-### Recovery Strategies 2026
+### Recovery Strategies 
 
 A comprehensive 46-slide health and wellness educational
 presentation integrating nutrition, hydration, exercise
